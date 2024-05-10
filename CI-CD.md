@@ -1,0 +1,3 @@
+- github aciton書くのがめんどう
+- codemagicを利用する
+  - https://codemagic.io/apps
